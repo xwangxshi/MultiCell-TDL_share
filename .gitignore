@@ -1,0 +1,9 @@
+.DS_Store
+**/.DS_Store
+.idea/
+**/*.asv
+**/*.pkl
+**/__pycache__/
+__temporary_data_files/
+**/Data 2025
+**/Deconstructing Gastrulation - Data
